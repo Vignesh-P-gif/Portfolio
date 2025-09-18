@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vignesh — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Vignesh">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sty.css"> <!-- External CSS -->
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="brand">Vignesh</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Hi, I’m <span>Vignesh</span></h1>
+      <p>Aspiring <strong>Full Stack Developer</strong> from Salem, TamilNadu.  
+      Passionate about web development, problem solving, and design.</p>
+      <a class="btn primary" href="#projects">View Projects</a>
+      <a class="btn secondary" href="Vignesh_Resume.pdf">Download Resume</a>
+    </div>
+    <div>
+      <img src="WhatsApp Image 2025-09-15 at 8.50.03 PM.jpeg" alt="Profile photo">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>I’ve completed my Higher Secondary education in Computer Science at Model School, where I developed a strong interest in technology.
+Currently, I’m learning front-end web development with HTML, CSS, and JavaScript.
+I enjoy building responsive and user-friendly websites from scratch.
+In addition to coding, I’m also exploring design tools like Figma and Canva.
+These tools help me understand visual design principles and improve my UI/UX skills.
+I’m passionate about combining code and creativity to bring digital ideas to life.</p>
+    </div>
+  </section>
+
+  <!-- Education & Skills -->
+  <section id="education">
+    <div class="grid two">
+      <div class="card">
+        <h2>Education</h2>
+        <h3>Higher Secondary (2022-23)</h3>
+        <p>Gugai Higher Secondary School – Computer Science</p>
+      </div>
+      <div class="card">
+        <h2>Skills</h2>
+        <p>✅ HTML & CSS (Beginner)</p>
+        <p>✅ JavaScript (Basics)</p>
+        <p>✅ MS Office / Google Suite</p>
+        <p>✅ Figma, Canva</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2 style="text-align:center; margin-bottom:20px;">Projects</h2>
+    <div class="grid three">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Developed a responsive personal portfolio website using HTML, CSS, and JavaScript.  
+Integrated smooth animations and transitions for an engaging user experience.  
+Ensured cross-device compatibility with a mobile-first design approach.  
+Showcased skills, projects, and contact details in a professional layout</p>
+        <p><a href="#">Live</a> · <a href="#">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>Poster Design</h3>
+        <p>Designed an attractive poster for a college coding event using Canva.  
+Focused on clean layout, vibrant colors, and readability to grab attention.  
+Collaborated with peers to finalize the design for promotion.  
+Helped boost event visibility and student participation.</p>
+        <p><a href="#">Live</a> · <a href="#">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>Hospital Homepage</h3>
+        <p>A basic hospital homepage was developed using HTML for structure, CSS for styling, and JavaScript for interactivity.
+It features sections like services, doctor profiles, appointment forms, and contact information.
+Responsive design ensures the site works well on both desktop and mobile devices.
+JavaScript enhances user experience through form validation and dynamic content display.</p>
+        <p><a href="#">Live</a> · <a href="#">Code</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="grid two">
+      <div class="card">
+        <h2>Contact Me</h2>
+        <form action="https://formspree.io/f/mzzpyjkw" method="POST" class="contact-form">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="_replyto" placeholder="Your Email" required>
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+      <div class="card">
+        <h2>Other Info</h2>
+        <p>Email: <a href="mailto:vickyrollins9@gmail.com">vickyrollins9@gmail.com</a></p>
+        <p>Phone: <a href="tel:+916383581407">+91 6383581407</a></p>
+        <p>Location: Salem, TamilNadu</p>
+        <h3>Links</h3>
+        <p><a href="https://github.com/https:/Vignesh-P-gif">GitHub</a></p>
+        <p><a href="http://linkedin.com/in/vignesh-p-b6613a2a8">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © <span id="year"></span> Vignesh. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
